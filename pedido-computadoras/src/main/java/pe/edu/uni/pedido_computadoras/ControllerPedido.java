@@ -1,4 +1,4 @@
-package pe.edu.uni.pedidocomputadoras;
+package pe.edu.uni.pedido_computadoras;
 
 import org.springframework.web.bind.annotation.RestController;
 

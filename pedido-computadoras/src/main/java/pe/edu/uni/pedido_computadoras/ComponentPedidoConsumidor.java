@@ -1,4 +1,4 @@
-package pe.edu.uni.pedidocomputadoras;
+package pe.edu.uni.pedido_computadoras;
 
 import java.util.Map;
 
